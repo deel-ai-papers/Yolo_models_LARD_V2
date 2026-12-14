@@ -22,7 +22,7 @@ Except for the models dedicated to piano_calibration, all the models provided he
 Finally, the dataset for *piano_calibration* is also available on HuggingFace at [huggingface.co/datasets/DEEL-AI/Runway_Thresholds](https://huggingface.co/datasets/DEEL-AI/Runway_Thresholds)
 
 # Paper
-The paper is be available in the proceedings of the ERTS 2026 conference and on Arxiv: [arxiv.org/abs/2603.26748](https://arxiv.org/abs/2603.26748)
+The paper is available in the proceedings of the ERTS 2026 conference and on Arxiv: [arxiv.org/abs/2603.26748](https://arxiv.org/abs/2603.26748)
 
 # Licence
 [AGPL](LICENSE): GNU Affero General Public inherited from Ultralytics
