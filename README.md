@@ -4,7 +4,7 @@ Repository dedicated to storing models trained on LARD_V2 with [Ultralytics](htt
 # Repository
 Models are divided into 3 categories:
 - `yolo_v8_models/` folder contain all the models trained from a yolov8 architecture with different label configurations, as described in our paper (only on `IN_ODD` or on both `IN_ODD` and `IN_EXTENDED_ODD`). 
-- `yolo_v11_models/` folder contains all the models trained from a yolov11 architecture with different data source configuration, as described in our paper: in **single-source** configurations, in **leave-one-out** configurations, or on the **complete** dataset.
+- `yolo_v11_models/` folder contains all the models trained from a yolov11 architecture with different data source configuration, as described in our paper: in **single-source** configurations, in **leave-one-out** configurations, or on the **complete** dataset. The `segmentation/` subfolder holds the segmentation models, and the `pose (4 corners extraction)/` subfolder holds pose models trained with the same parameters, which extract the 4 runway corners directly from the YOLO keypoint output, always ordered **[top-left, top-right, bottom-right, bottom-left]**.
 - `piano_calibration_model/` folder contains the model trained on the piano detection task used during the calibration process of the different simulators, as described in our paper.
 
 # Training reproductibility
